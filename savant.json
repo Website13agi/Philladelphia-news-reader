@@ -6,7 +6,7 @@
   "gameType": "R",
   "source": "MLB Official Stats API",
   "sourceUrl": "https://statsapi.mlb.com/",
-  "updatedAt": "2026-12-02T02:36:26.486094+00:00",
+  "updatedAt": "2026-12-03T07:26:12.562351+00:00",
   "batters": [
     {
       "player_id": 669016,
@@ -154,6 +154,35 @@
       }
     },
     {
+      "player_id": 662139,
+      "player_name": "Daulton Varsho",
+      "stats": {
+        "g": 0,
+        "ab": 0,
+        "pa": 0,
+        "h": 0,
+        "1b": 0,
+        "2b": 0,
+        "3b": 0,
+        "hr": 0,
+        "r": 0,
+        "rbi": 0,
+        "bb": 0,
+        "so": 0,
+        "sb": 0,
+        "cs": 0,
+        "avg": null,
+        "obp": null,
+        "slg": null,
+        "ops": null,
+        "tb": 0,
+        "ibb": 0,
+        "hbp": 0,
+        "sf": 0,
+        "sh": 0
+      }
+    },
+    {
       "player_id": 656537,
       "player_name": "Derek Hill",
       "stats": {
@@ -214,6 +243,35 @@
     {
       "player_id": 687282,
       "player_name": "Gabriel Rincones Jr.",
+      "stats": {
+        "g": 0,
+        "ab": 0,
+        "pa": 0,
+        "h": 0,
+        "1b": 0,
+        "2b": 0,
+        "3b": 0,
+        "hr": 0,
+        "r": 0,
+        "rbi": 0,
+        "bb": 0,
+        "so": 0,
+        "sb": 0,
+        "cs": 0,
+        "avg": null,
+        "obp": null,
+        "slg": null,
+        "ops": null,
+        "tb": 0,
+        "ibb": 0,
+        "hbp": 0,
+        "sf": 0,
+        "sh": 0
+      }
+    },
+    {
+      "player_id": 650402,
+      "player_name": "Gleyber Torres",
       "stats": {
         "g": 0,
         "ab": 0,
@@ -417,6 +475,35 @@
     {
       "player_id": 665561,
       "player_name": "Rafael Marchán",
+      "stats": {
+        "g": 0,
+        "ab": 0,
+        "pa": 0,
+        "h": 0,
+        "1b": 0,
+        "2b": 0,
+        "3b": 0,
+        "hr": 0,
+        "r": 0,
+        "rbi": 0,
+        "bb": 0,
+        "so": 0,
+        "sb": 0,
+        "cs": 0,
+        "avg": null,
+        "obp": null,
+        "slg": null,
+        "ops": null,
+        "tb": 0,
+        "ibb": 0,
+        "hbp": 0,
+        "sf": 0,
+        "sh": 0
+      }
+    },
+    {
+      "player_id": 657656,
+      "player_name": "Ramón Laureano",
       "stats": {
         "g": 0,
         "ab": 0,
