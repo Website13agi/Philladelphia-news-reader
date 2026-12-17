@@ -6,7 +6,7 @@
   "gameType": "R",
   "source": "MLB Official Stats API",
   "sourceUrl": "https://statsapi.mlb.com/",
-  "updatedAt": "2026-12-16T21:05:38.861338+00:00",
+  "updatedAt": "2026-12-17T05:54:47.986458+00:00",
   "batters": [
     {
       "player_id": 669016,
